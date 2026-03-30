@@ -1,0 +1,16 @@
+com\caseflow\hearing\controller\HearingControllerTest.class
+com\caseflow\notifications\service\NotificationServiceTest.class
+com\caseflow\workflow\controller\WorkflowControllerTest.class
+com\caseflow\compliance\controller\ComplianceControllerTest.class
+com\caseflow\notifications\controller\NotificationControllerTest.class
+com\caseflow\appeals\service\AppealServiceTest.class
+com\caseflow\compliance\service\ComplianceServiceTest.class
+com\caseflow\hearing\service\HearingServiceTest.class
+com\caseflow\reporting\controller\ReportControllerTest.class
+com\caseflow\reporting\service\ReportServiceTest.class
+com\caseflow\iam\controller\AuthControllerTest.class
+com\caseflow\cases\controller\CaseControllerTest.class
+com\caseflow\workflow\service\WorkflowServiceTest.class
+com\caseflow\appeals\controller\AppealControllerTest.class
+com\caseflow\cases\service\CaseServiceTest.class
+com\caseflow\iam\service\UserServiceTest.class
